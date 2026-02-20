@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: pharmaguard-backend
+    runtime: python
+    rootDir: pharma_guard
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    plan: free
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false

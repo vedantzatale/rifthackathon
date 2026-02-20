@@ -1,0 +1,155 @@
+{
+  "version": "2026.1",
+  "gene_activity": {
+    "CYP2D6": {
+      "*1": 1.0,
+      "*2": 1.0,
+      "*3": 0.0,
+      "*4": 0.0,
+      "*5": 0.0,
+      "*6": 0.0
+    },
+    "CYP2C19": {
+      "*1": 1.0,
+      "*2": 0.0,
+      "*3": 0.0,
+      "*17": 1.5
+    },
+    "CYP2C9": {
+      "*1": 1.0,
+      "*2": 0.5,
+      "*3": 0.0,
+      "*5": 0.5,
+      "*6": 0.0
+    },
+    "SLCO1B1": {
+      "*1": 1.0,
+      "*1b": 1.0,
+      "*5": 0.0
+    },
+    "TPMT": {
+      "*1": 1.0,
+      "*2": 0.0,
+      "*3A": 0.0,
+      "*3B": 0.0,
+      "*3C": 0.0
+    },
+    "DPYD": {
+      "*1": 1.0,
+      "*2A": 0.0,
+      "*13": 0.0,
+      "*9B": 0.5,
+      "HapB3": 0.5
+    }
+  },
+  "activity_to_phenotype": {
+    "CYP2D6": [
+      { "max": 0.25, "phenotype": "PM" },
+      { "max": 1.25, "phenotype": "IM" },
+      { "max": 2.25, "phenotype": "NM" },
+      { "max": 3.0, "phenotype": "RM" },
+      { "max": 99.0, "phenotype": "URM" }
+    ],
+    "CYP2C19": [
+      { "max": 0.25, "phenotype": "PM" },
+      { "max": 1.25, "phenotype": "IM" },
+      { "max": 2.25, "phenotype": "NM" },
+      { "max": 2.75, "phenotype": "RM" },
+      { "max": 99.0, "phenotype": "URM" }
+    ],
+    "CYP2C9": [
+      { "max": 0.25, "phenotype": "PM" },
+      { "max": 1.25, "phenotype": "IM" },
+      { "max": 99.0, "phenotype": "NM" }
+    ],
+    "SLCO1B1": [
+      { "max": 0.25, "phenotype": "PM" },
+      { "max": 1.25, "phenotype": "IM" },
+      { "max": 99.0, "phenotype": "NM" }
+    ],
+    "TPMT": [
+      { "max": 0.25, "phenotype": "PM" },
+      { "max": 1.25, "phenotype": "IM" },
+      { "max": 99.0, "phenotype": "NM" }
+    ],
+    "DPYD": [
+      { "max": 0.25, "phenotype": "PM" },
+      { "max": 1.25, "phenotype": "IM" },
+      { "max": 99.0, "phenotype": "NM" }
+    ]
+  },
+  "ddgi_rules": {
+    "OMEPRAZOLE": { "inhibits": { "CYP2C19": "strong" } },
+    "ESOMEPRAZOLE": { "inhibits": { "CYP2C19": "strong" } },
+    "FLUOXETINE": { "inhibits": { "CYP2D6": "strong" } },
+    "PAROXETINE": { "inhibits": { "CYP2D6": "strong" } },
+    "AMIODARONE": { "inhibits": { "CYP2C9": "moderate" } },
+    "VORICONAZOLE": { "inhibits": { "CYP2C9": "moderate" } },
+    "RIFAMPIN": { "induces": { "CYP2D6": "moderate", "CYP2C19": "strong", "CYP2C9": "strong" } },
+    "CARBAMAZEPINE": { "induces": { "CYP2C19": "strong", "CYP2C9": "moderate" } },
+    "ST_JOHNS_WORT": { "induces": { "CYP2C19": "moderate" } }
+  },
+  "drug_catalog": [
+    { "name": "CODEINE", "gene": "CYP2D6", "drug_type": "prodrug", "cpic_level": "A", "guideline_source": "CPIC Codeine-CYP2D6" },
+    { "name": "TRAMADOL", "gene": "CYP2D6", "drug_type": "prodrug", "cpic_level": "A", "guideline_source": "CPIC Opioids-CYP2D6" },
+    { "name": "HYDROCODONE", "gene": "CYP2D6", "drug_type": "prodrug", "cpic_level": "B", "guideline_source": "CPIC Opioids-CYP2D6" },
+    { "name": "TAMOXIFEN", "gene": "CYP2D6", "drug_type": "prodrug", "cpic_level": "A", "guideline_source": "CPIC Tamoxifen-CYP2D6" },
+    { "name": "DEXTROMETHORPHAN", "gene": "CYP2D6", "drug_type": "prodrug", "cpic_level": "B", "guideline_source": "CPIC CYP2D6 Phenoconversion" },
+    { "name": "FLUOXETINE", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC SSRI-CYP2D6" },
+    { "name": "PAROXETINE", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC SSRI-CYP2D6" },
+    { "name": "VENLAFAXINE", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC Antidepressants-CYP2D6" },
+    { "name": "NORTRIPTYLINE", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC TCAs-CYP2D6" },
+    { "name": "AMITRIPTYLINE", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC TCAs-CYP2D6" },
+    { "name": "DESIPRAMINE", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC TCAs-CYP2D6" },
+    { "name": "IMIPRAMINE", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC TCAs-CYP2D6" },
+    { "name": "METOPROLOL", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "B", "guideline_source": "CPIC Beta-blockers-CYP2D6" },
+    { "name": "CARVEDILOL", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "B", "guideline_source": "CPIC Beta-blockers-CYP2D6" },
+    { "name": "PROPAFENONE", "gene": "CYP2D6", "drug_type": "active_narrow_therapeutic", "cpic_level": "A", "guideline_source": "CPIC Antiarrhythmics-CYP2D6" },
+    { "name": "FLECAINIDE", "gene": "CYP2D6", "drug_type": "active_narrow_therapeutic", "cpic_level": "A", "guideline_source": "CPIC Antiarrhythmics-CYP2D6" },
+    { "name": "RISPERIDONE", "gene": "CYP2D6", "drug_type": "active_narrow_therapeutic", "cpic_level": "A", "guideline_source": "CPIC Antipsychotics-CYP2D6" },
+    { "name": "ARIPIPRAZOLE", "gene": "CYP2D6", "drug_type": "active_narrow_therapeutic", "cpic_level": "A", "guideline_source": "CPIC Antipsychotics-CYP2D6" },
+    { "name": "HALOPERIDOL", "gene": "CYP2D6", "drug_type": "active_narrow_therapeutic", "cpic_level": "B", "guideline_source": "CPIC Antipsychotics-CYP2D6" },
+    { "name": "ATOMOXETINE", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC ADHD-CYP2D6" },
+    { "name": "ONDANSETRON", "gene": "CYP2D6", "drug_type": "active", "cpic_level": "B", "guideline_source": "CPIC Antiemetics-CYP2D6" },
+
+    { "name": "CLOPIDOGREL", "gene": "CYP2C19", "drug_type": "prodrug", "cpic_level": "A", "guideline_source": "CPIC Clopidogrel-CYP2C19" },
+    { "name": "VORICONAZOLE", "gene": "CYP2C19", "drug_type": "active_narrow_therapeutic", "cpic_level": "A", "guideline_source": "CPIC Voriconazole-CYP2C19" },
+    { "name": "OMEPRAZOLE", "gene": "CYP2C19", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC PPIs-CYP2C19" },
+    { "name": "ESOMEPRAZOLE", "gene": "CYP2C19", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC PPIs-CYP2C19" },
+    { "name": "LANSOPRAZOLE", "gene": "CYP2C19", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC PPIs-CYP2C19" },
+    { "name": "PANTOPRAZOLE", "gene": "CYP2C19", "drug_type": "active", "cpic_level": "B", "guideline_source": "CPIC PPIs-CYP2C19" },
+    { "name": "CITALOPRAM", "gene": "CYP2C19", "drug_type": "active_narrow_therapeutic", "cpic_level": "A", "guideline_source": "CPIC SSRI-CYP2C19" },
+    { "name": "ESCITALOPRAM", "gene": "CYP2C19", "drug_type": "active_narrow_therapeutic", "cpic_level": "A", "guideline_source": "CPIC SSRI-CYP2C19" },
+    { "name": "SERTRALINE", "gene": "CYP2C19", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC SSRI-CYP2C19" },
+    { "name": "DIAZEPAM", "gene": "CYP2C19", "drug_type": "active", "cpic_level": "B", "guideline_source": "CPIC Benzodiazepines-CYP2C19" },
+    { "name": "CLOMIPRAMINE", "gene": "CYP2C19", "drug_type": "active_narrow_therapeutic", "cpic_level": "B", "guideline_source": "CPIC TCAs-CYP2C19" },
+    { "name": "DOXEPIN", "gene": "CYP2C19", "drug_type": "active_narrow_therapeutic", "cpic_level": "B", "guideline_source": "CPIC TCAs-CYP2C19" },
+
+    { "name": "WARFARIN", "gene": "CYP2C9", "drug_type": "active_narrow_therapeutic", "cpic_level": "A", "guideline_source": "CPIC Warfarin-CYP2C9/VKORC1" },
+    { "name": "PHENYTOIN", "gene": "CYP2C9", "drug_type": "active_narrow_therapeutic", "cpic_level": "A", "guideline_source": "CPIC Phenytoin-CYP2C9" },
+    { "name": "IBUPROFEN", "gene": "CYP2C9", "drug_type": "active", "cpic_level": "B", "guideline_source": "CPIC NSAIDs-CYP2C9" },
+    { "name": "DICLOFENAC", "gene": "CYP2C9", "drug_type": "active", "cpic_level": "B", "guideline_source": "CPIC NSAIDs-CYP2C9" },
+    { "name": "FLURBIPROFEN", "gene": "CYP2C9", "drug_type": "active", "cpic_level": "B", "guideline_source": "CPIC NSAIDs-CYP2C9" },
+    { "name": "CELECOXIB", "gene": "CYP2C9", "drug_type": "active", "cpic_level": "A", "guideline_source": "CPIC Celecoxib-CYP2C9" },
+    { "name": "LOSARTAN", "gene": "CYP2C9", "drug_type": "prodrug", "cpic_level": "B", "guideline_source": "CPIC ARBs-CYP2C9" },
+    { "name": "GLIMEPIRIDE", "gene": "CYP2C9", "drug_type": "active_narrow_therapeutic", "cpic_level": "B", "guideline_source": "CPIC Sulfonylureas-CYP2C9" },
+    { "name": "GLIPIZIDE", "gene": "CYP2C9", "drug_type": "active_narrow_therapeutic", "cpic_level": "B", "guideline_source": "CPIC Sulfonylureas-CYP2C9" },
+    { "name": "GLYBURIDE", "gene": "CYP2C9", "drug_type": "active_narrow_therapeutic", "cpic_level": "B", "guideline_source": "CPIC Sulfonylureas-CYP2C9" },
+    { "name": "PIOGLITAZONE", "gene": "CYP2C9", "drug_type": "active", "cpic_level": "C", "guideline_source": "CPIC Diabetes-CYP2C9" },
+
+    { "name": "SIMVASTATIN", "gene": "SLCO1B1", "drug_type": "active_toxicity", "cpic_level": "A", "guideline_source": "CPIC Statins-SLCO1B1" },
+    { "name": "ATORVASTATIN", "gene": "SLCO1B1", "drug_type": "active_toxicity", "cpic_level": "B", "guideline_source": "CPIC Statins-SLCO1B1" },
+    { "name": "ROSUVASTATIN", "gene": "SLCO1B1", "drug_type": "active_toxicity", "cpic_level": "B", "guideline_source": "CPIC Statins-SLCO1B1" },
+    { "name": "PITAVASTATIN", "gene": "SLCO1B1", "drug_type": "active_toxicity", "cpic_level": "B", "guideline_source": "CPIC Statins-SLCO1B1" },
+    { "name": "PRAVASTATIN", "gene": "SLCO1B1", "drug_type": "active_toxicity", "cpic_level": "B", "guideline_source": "CPIC Statins-SLCO1B1" },
+
+    { "name": "AZATHIOPRINE", "gene": "TPMT", "drug_type": "toxic_metabolite_clearance", "cpic_level": "A", "guideline_source": "CPIC Thiopurines-TPMT" },
+    { "name": "MERCAPTOPURINE", "gene": "TPMT", "drug_type": "toxic_metabolite_clearance", "cpic_level": "A", "guideline_source": "CPIC Thiopurines-TPMT" },
+    { "name": "THIOGUANINE", "gene": "TPMT", "drug_type": "toxic_metabolite_clearance", "cpic_level": "A", "guideline_source": "CPIC Thiopurines-TPMT" },
+    { "name": "CISPLATIN", "gene": "TPMT", "drug_type": "active_narrow_therapeutic", "cpic_level": "C", "guideline_source": "CPIC Oncology-TPMT exploratory" },
+
+    { "name": "FLUOROURACIL", "gene": "DPYD", "drug_type": "toxic_metabolite_clearance", "cpic_level": "A", "guideline_source": "CPIC Fluoropyrimidines-DPYD" },
+    { "name": "CAPECITABINE", "gene": "DPYD", "drug_type": "toxic_metabolite_clearance", "cpic_level": "A", "guideline_source": "CPIC Fluoropyrimidines-DPYD" },
+    { "name": "TEGAFUR", "gene": "DPYD", "drug_type": "toxic_metabolite_clearance", "cpic_level": "A", "guideline_source": "CPIC Fluoropyrimidines-DPYD" }
+  ]
+}

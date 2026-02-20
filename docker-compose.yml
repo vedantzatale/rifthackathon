@@ -1,0 +1,24 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: ./pharma_guard
+    container_name: pharmaguard-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./pharma_guard/.env
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./pharma-ui
+    container_name: pharmaguard-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    depends_on:
+      - backend
+    restart: unless-stopped

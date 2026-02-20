@@ -1,0 +1,46 @@
+PharmaGuard LinkedIn Video Script
+
+[Opening Hook]
+Hi everyone, I want to show you PharmaGuard, a pharmacogenomics decision-support system that converts raw VCF genomic data into structured, clinically relevant medication risk insights.
+
+[What This Project Does]
+PharmaGuard helps estimate whether a drug is likely to be Safe, needs Adjusted Dosage, could be Toxic, or may be Ineffective for a specific patient, based on drug-gene interactions.
+
+It combines:
+1. Variant parsing from VCF files
+2. Rule-based CPIC-aligned pharmacogenomic logic
+3. Deterministic confidence scoring
+4. LLM-generated mechanism explanations
+5. Strict JSON output for hackathon-grade schema validation
+
+[Tech Stack]
+Frontend is Next.js in the pharma-ui folder.
+Backend is FastAPI in the pharma_guard folder.
+Database is SQLite for CPIC guideline retrieval.
+Deployment targets are Vercel for frontend and Render for backend.
+
+[How Execution Works End-to-End]
+Step 1: User uploads a VCF file and selects a target drug in the frontend.
+Step 2: Frontend sends multipart form data to FastAPI /analyze.
+Step 3: Backend parser reads the VCF, extracts target rsIDs, genotype, quality, and depth.
+Step 4: Clinical engine maps gene activity and diplotype to phenotype, then derives risk label and recommendation.
+Step 5: Confidence score is computed with a hybrid deterministic formula:
+Confidence = weighted VCF quality + CPIC evidence strength + LLM consistency.
+Step 6: LLM generates a mechanism explanation grounded in CPIC context.
+Step 7: Response is formatted to strict hackathon JSON schema with zero extra top-level keys.
+Step 8: Frontend renders risk cards, variant details, recommendation, and downloadable JSON/PDF.
+
+[Why This Matters]
+This architecture keeps the high-stakes decision logic deterministic and auditable, while using the LLM for explainability, not for core risk computation.
+
+[Demo Talk Track]
+Here I upload a sample VCF.
+I choose Clopidogrel.
+The backend parses CYP2C19-relevant variants.
+You can see the computed phenotype, risk label, confidence score, and mechanism explanation.
+And the output JSON is strict-schema compliant for automated grading.
+
+[Closing]
+That’s PharmaGuard: practical precision-medicine engineering with clinical logic, explainability, and deployable full-stack infrastructure.
+
+Thanks for watching.

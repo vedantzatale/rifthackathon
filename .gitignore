@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Node/Frontend
+node_modules/
+.next/
+build/
+
+# OS Files
+.DS_Store
